@@ -1,0 +1,1 @@
+-r quran-backend/requirements.txt

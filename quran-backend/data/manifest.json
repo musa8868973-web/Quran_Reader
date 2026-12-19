@@ -1,0 +1,16 @@
+{
+  "source_ref": "1",
+  "base_url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/",
+  "files": {
+    "ara-quran-la.json": "9792426c48d02cb9a8a89cc6a17910ad432c8bcac65c16eb5e27d1b2b743d1b0",
+    "ara-quranindopak.json": "488c7768fb775348705c07715a553928163548506d388c4fe56207b95f5eceeb",
+    "ara-quranuthmanihaf.json": "1102ef9e0bab89a28c90b513b5281687948dddc905dcef2e1af9206bb151b91f",
+    "eng-abdullahyusufal.json": "cf37ea594c999d6f00e10c295f72994a4b672f03fc6aa6cabf60eb2ce6d47af0",
+    "eng-ummmuhammad.json": "5ac5aab3e152dd76b615d8748e2198c428f88cd3bd19d240b3e8feb89de6f28c",
+    "info.json": "99c654caeea7c63bf9634703167ea0f806d90c55f98d23e2e82d3e3d1b74075c",
+    "urd-abulaalamaududi.json": "393d1e09944d7d0bb56958ff6e268a92d2e6e1888dc6a4b148bd5c68df886796",
+    "urd-ahmedali.json": "cadc9eec045f9e2f99f97264b614319d81d4fad86987e97a105660fb474aa4df",
+    "urd-fatehmuhammadja.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+    "urd-muhammadjunagar.json": "a7e464690956212f8635080f73c553cb47252b08bc4250499661c34f5291914f"
+  }
+}

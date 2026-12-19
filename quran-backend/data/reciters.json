@@ -1,0 +1,30 @@
+{
+  "_note": "URL patterns hain, files nahi. `python scripts/check_audio.py --write` chalao: jo reciter kaam nahi karta uska verified=false ho jata hai aur API usse chhupa deti hai.",
+  "reciters": [
+    {"key": "alafasy", "name": "Mishary Rashid Alafasy", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Alafasy_128kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.alafasy", "bitrate": 128}, "verified": null},
+    {"key": "husary", "name": "Mahmoud Khalil Al-Husary", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Husary_128kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.husary", "bitrate": 128}, "verified": null},
+    {"key": "abdulbasit", "name": "Abdul Basit Abdus Samad (Murattal)", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Abdul_Basit_Murattal_192kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.abdulbasitmurattal", "bitrate": 192}, "verified": null},
+    {"key": "minshawi", "name": "Mohamed Siddiq Al-Minshawi (Murattal)", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Minshawy_Murattal_128kbps"}, "surah": null, "verified": null},
+    {"key": "sudais", "name": "Abdul Rahman Al-Sudais", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Abdurrahmaan_As-Sudais_192kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.abdurrahmaansudais", "bitrate": 192}, "verified": null},
+    {"key": "shuraym", "name": "Saud Al-Shuraim", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Saood_ash-Shuraym_128kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.saoodshuraym", "bitrate": 128}, "verified": null},
+    {"key": "maher", "name": "Maher Al-Muaiqly", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "MaherAlMuaiqly128kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.mahermuaiqly", "bitrate": 128}, "verified": null},
+    {"key": "hudhaify", "name": "Ali Al-Hudhaify", "kind": "recitation", "language": "ar",
+     "ayah": {"provider": "everyayah", "folder": "Hudhaify_128kbps"},
+     "surah": {"provider": "islamic_network", "edition": "ar.hudhaify", "bitrate": 128}, "verified": null},
+    {"key": "urdu-shamshad", "name": "Urdu translation audio (Shamshad Ali Khan)", "kind": "translation_audio", "language": "ur",
+     "ayah": {"provider": "everyayah", "folder": "translations/urdu_shamshad_ali_khan_46kbps"}, "surah": null, "verified": null}
+  ]
+}

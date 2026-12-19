@@ -1,0 +1,18 @@
+{
+  "base_url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{ref}/",
+  "ref": "1",
+  "info_file": "info.json",
+  "arabic": [
+    {"key": "uthmani", "file": "ara-quranuthmanihaf", "name": "Uthmani (Madinah Mushaf, Hafs)", "origin": "King Fahd Quran Printing Complex (qurancomplex.gov.sa)", "default": true},
+    {"key": "indopak", "file": "ara-quranindopak", "name": "Indo-Pak script", "origin": "King Fahd Quran Printing Complex (fonts.qurancomplex.gov.sa)"}
+  ],
+  "texts": [
+    {"key": "ur-jalandhry", "file": "urd-fatehmuhammadja", "kind": "translation", "language": "ur", "name": "Fateh Muhammad Jalandhry", "author": "Fateh Muhammad Jalandhry", "direction": "rtl", "origin": "tanzil.net", "default": true},
+    {"key": "ur-maududi", "file": "urd-abulaalamaududi", "kind": "translation", "language": "ur", "name": "Abul A'la Maududi", "author": "Abul A'la Maududi", "direction": "rtl", "origin": "tanzil.net"},
+    {"key": "ur-junagarhi", "file": "urd-muhammadjunagar", "kind": "translation", "language": "ur", "name": "Muhammad Junagarhi", "author": "Muhammad Junagarhi", "direction": "rtl", "origin": "tanzil.net"},
+    {"key": "ur-ahmedali", "file": "urd-ahmedali", "kind": "translation", "language": "ur", "name": "Ahmed Ali", "author": "Ahmed Ali", "direction": "rtl", "origin": "tanzil.net"},
+    {"key": "en-sahih", "file": "eng-ummmuhammad", "kind": "translation", "language": "en", "name": "Saheeh International", "author": "Umm Muhammad (Saheeh International)", "direction": "ltr", "origin": "tanzil.net", "default": true},
+    {"key": "en-yusufali", "file": "eng-abdullahyusufal", "kind": "translation", "language": "en", "name": "Abdullah Yusuf Ali", "author": "Abdullah Yusuf Ali", "direction": "ltr", "origin": "tanzil.net"},
+    {"key": "tl-latin", "file": "ara-quran-la", "kind": "transliteration", "language": "tl", "name": "English transliteration", "author": "Tanzil Project", "direction": "ltr", "origin": "tanzil.net"}
+  ]
+}
