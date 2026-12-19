@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Outer 8-pointed Rub el Hizb star (two overlapping squares) -->
+  <rect x="13" y="13" width="38" height="38" rx="3" stroke="#315c49" stroke-width="3.5" fill="none"/>
+  <rect x="13" y="13" width="38" height="38" rx="3" transform="rotate(45 32 32)" stroke="#315c49" stroke-width="3.5" fill="none"/>
+  <!-- Inner diamond & center dot -->
+  <circle cx="32" cy="32" r="9.5" stroke="#c7a66a" stroke-width="2.75" fill="none"/>
+  <circle cx="32" cy="32" r="3.5" fill="#315c49"/>
+</svg>
